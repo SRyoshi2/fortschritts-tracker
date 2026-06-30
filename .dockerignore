@@ -1,0 +1,15 @@
+# Node-Module nicht in den Build-Context kopieren (werden im Container neu installiert)
+**/node_modules
+
+# Python-Cache und virtuelle Umgebungen
+**/__pycache__
+**/*.pyc
+backend/.venv
+backend/static
+
+# Datenbank
+**/*.db
+
+# Git
+.git
+.gitignore

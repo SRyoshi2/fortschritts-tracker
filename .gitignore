@@ -1,0 +1,22 @@
+# Umgebungsvariablen (sensible Daten)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build-Artefakte
+backend/static/
+frontend/dist/
+
+# Datenbank
+*.db
+
+# Docker
+.docker/
